@@ -1,0 +1,103 @@
+
+nav {
+    background: linear-gradient(90deg, #e74c3c, #c0392b);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 15px 0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      position: sticky;
+      z-index: 10;
+      margin-bottom: 90px;
+      border-radius: 30px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 18px;
+      position: relative;
+      padding: 8px 0;
+      transition: 0.3s;
+    }
+
+    nav a::before {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 3px;
+      bottom: 0;
+      left: 0;
+      background-color: #fff;
+      transition: width 0.3s ease-in-out;
+    }
+
+    nav a:hover::before {
+      width: 100%;
+    }
+
+    nav a:hover {
+      transform: scale(1.05);
+    }
+
+    
+a {
+    color: black;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+a:hover {
+    color:black;
+   
+}
+
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+
+.bebidas, .chocolates, .salgadinhos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 30px;
+  justify-content: center;
+}
+
+
+.bebidas img, .chocolates img, .salgadinhos img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.bebidas img:hover, .chocolates img:hover, .salgadinhos img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+p{
+  color: lightslategray;
+}
+p:hover{
+  color: black;
+}
+
+
+
